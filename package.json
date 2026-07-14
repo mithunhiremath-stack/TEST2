@@ -1,0 +1,16 @@
+{
+  "name": "ghas-vulnerable-app-lab",
+  "version": "1.0.0",
+  "description": "Deliberately vulnerable training app for GitHub Advanced Security (GH-500). Do not deploy.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Certy (Coded Vision Design)",
+  "dependencies": {
+    "express": "^4.18.2",
+    "lodash": "4.17.4"
+  }
+}
