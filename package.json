@@ -11,6 +11,6 @@
   "author": "Certy (Coded Vision Design)",
   "dependencies": {
     "express": "^4.18.2",
-    "lodash": "4.17.4"
+    "lodash": "4.18.1"
   }
 }
